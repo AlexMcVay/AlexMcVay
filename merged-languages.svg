@@ -1,38 +1,38 @@
 
     <svg xmlns="http://www.w3.org/2000/svg" width="400" height="100">
       <clipPath id="rect-clip"><rect width="400" height="16" rx="8" /></clipPath>
-      <g clip-path="url(#rect-clip)"><rect x="0" y="0" width="110.58551792943403" height="16" fill="#e34c26" /><rect x="110.58551792943403" y="0" width="103.15879911158288" height="16" fill="#f1e05a" /><rect x="213.74431704101693" y="0" width="71.97859580912419" height="16" fill="#DA5B0B" /><rect x="285.72291285014114" y="0" width="33.68016050030273" height="16" fill="#3572A5" /><rect x="319.4030733504439" y="0" width="26.23383051280096" height="16" fill="#663399" /><rect x="345.63690386324487" y="0" width="15.062623445308962" height="16" fill="#b07219" /><rect x="360.69952730855385" y="0" width="7.907659406902198" height="16" fill="#336790" /><rect x="368.60718671545607" y="0" width="7.496447421053369" height="16" fill="#f34b7d" /></g>
+      <g clip-path="url(#rect-clip)"><rect x="0" y="0" width="248.78097727025818" height="16" fill="#e34c26" /><rect x="248.78097727025818" y="0" width="54.22893304201924" height="16" fill="#f1e05a" /><rect x="303.00991031227744" y="0" width="34.88948975773451" height="16" fill="#DA5B0B" /><rect x="337.89940007001195" y="0" width="21.531390702895838" height="16" fill="#3572A5" /><rect x="359.4307907729078" y="0" width="14.300846178916746" height="16" fill="#663399" /><rect x="373.73163695182456" y="0" width="7.301160025590575" height="16" fill="#b07219" /><rect x="381.0327969774151" y="0" width="3.8330033919582824" height="16" fill="#336790" /><rect x="384.8658003693734" y="0" width="3.633680576512198" height="16" fill="#f34b7d" /></g>
       
       <g transform="translate(0, 25)">
         <circle cx="5" cy="5" r="5" fill="#e34c26" />
-        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">HTML 27.6%</text>
+        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">HTML 62.2%</text>
       </g>
       <g transform="translate(100, 25)">
         <circle cx="5" cy="5" r="5" fill="#f1e05a" />
-        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">JavaScript 25.8%</text>
+        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">JavaScript 13.6%</text>
       </g>
       <g transform="translate(200, 25)">
         <circle cx="5" cy="5" r="5" fill="#DA5B0B" />
-        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">Jupyter Notebook 18.0%</text>
+        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">Jupyter Notebook 8.7%</text>
       </g>
       <g transform="translate(300, 25)">
         <circle cx="5" cy="5" r="5" fill="#3572A5" />
-        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">Python 8.4%</text>
+        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">Python 5.4%</text>
       </g>
       <g transform="translate(0, 45)">
         <circle cx="5" cy="5" r="5" fill="#663399" />
-        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">CSS 6.6%</text>
+        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">CSS 3.6%</text>
       </g>
       <g transform="translate(100, 45)">
         <circle cx="5" cy="5" r="5" fill="#b07219" />
-        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">Java 3.8%</text>
+        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">Java 1.8%</text>
       </g>
       <g transform="translate(200, 45)">
         <circle cx="5" cy="5" r="5" fill="#336790" />
-        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">PLpgSQL 2.0%</text>
+        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">PLpgSQL 1.0%</text>
       </g>
       <g transform="translate(300, 45)">
         <circle cx="5" cy="5" r="5" fill="#f34b7d" />
-        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">C++ 1.9%</text>
+        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">C++ 0.9%</text>
       </g>
     </svg>
