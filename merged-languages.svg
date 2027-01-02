@@ -1,7 +1,7 @@
 
     <svg xmlns="http://www.w3.org/2000/svg" width="400" height="100">
       <clipPath id="rect-clip"><rect width="400" height="16" rx="8" /></clipPath>
-      <g clip-path="url(#rect-clip)"><rect x="0" y="0" width="248.78097727025818" height="16" fill="#e34c26" /><rect x="248.78097727025818" y="0" width="54.22893304201924" height="16" fill="#f1e05a" /><rect x="303.00991031227744" y="0" width="34.88948975773451" height="16" fill="#DA5B0B" /><rect x="337.89940007001195" y="0" width="21.531390702895838" height="16" fill="#3572A5" /><rect x="359.4307907729078" y="0" width="14.300846178916746" height="16" fill="#663399" /><rect x="373.73163695182456" y="0" width="7.301160025590575" height="16" fill="#b07219" /><rect x="381.0327969774151" y="0" width="3.8330033919582824" height="16" fill="#336790" /><rect x="384.8658003693734" y="0" width="3.633680576512198" height="16" fill="#f34b7d" /></g>
+      <g clip-path="url(#rect-clip)"><rect x="0" y="0" width="248.8834706612776" height="16" fill="#e34c26" /><rect x="248.8834706612776" y="0" width="54.19217769776091" height="16" fill="#f1e05a" /><rect x="303.0756483590385" y="0" width="34.86584232203723" height="16" fill="#DA5B0B" /><rect x="337.9414906810757" y="0" width="21.51679713386817" height="16" fill="#3572A5" /><rect x="359.4582878149439" y="0" width="14.29115333609271" height="16" fill="#663399" /><rect x="373.7494411510366" y="0" width="7.296211437536707" height="16" fill="#b07219" /><rect x="381.0456525885733" y="0" width="3.8304054548182394" height="16" fill="#336790" /><rect x="384.87605804339154" y="0" width="3.631217736603269" height="16" fill="#f34b7d" /></g>
       
       <g transform="translate(0, 25)">
         <circle cx="5" cy="5" r="5" fill="#e34c26" />
@@ -9,7 +9,7 @@
       </g>
       <g transform="translate(100, 25)">
         <circle cx="5" cy="5" r="5" fill="#f1e05a" />
-        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">JavaScript 13.6%</text>
+        <text x="15" y="9" font-family="sans-serif" font-size="10" fill="#666">JavaScript 13.5%</text>
       </g>
       <g transform="translate(200, 25)">
         <circle cx="5" cy="5" r="5" fill="#DA5B0B" />
